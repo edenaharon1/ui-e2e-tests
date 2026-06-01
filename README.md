@@ -1,4 +1,4 @@
-# Playwright Automation Assessment - Part 1
+# Playwright Automation Assessment 
 
 This repository demonstrates a web automation script using the Playwright library in a Node.js environment to test a dynamic registration flow.
 
